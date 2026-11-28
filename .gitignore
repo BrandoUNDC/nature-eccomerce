@@ -1,0 +1,17 @@
+# Dependencias y compilados
+node_modules/
+dist/
+*.log
+
+# Variables de entorno secretas (NUNCA subir a GitHub)
+.env
+.env.local
+.env.*.local
+
+# Imágenes subidas en ejecución local (conservando las 6 fotos semilla de demostración)
+backend/uploads/products/prod-*
+
+# Archivos del sistema operativo / editor
+.DS_Store
+Thumbs.db
+.vscode/

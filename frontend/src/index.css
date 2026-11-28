@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm Alabaster & Botanical Apothecary Palette (No sterile gray/blue) */
+    --background: 42 29% 96%;          /* #F7F5EF Warm raw cotton */
+    --foreground: 40 8% 10%;           /* #1B1A17 Deep warm charcoal */
+
+    --card: 42 33% 98%;                /* #FCFBF8 Chalk surface */
+    --card-foreground: 40 8% 10%;
+
+    --popover: 42 33% 98%;
+    --popover-foreground: 40 8% 10%;
+
+    --primary: 145 31% 19%;            /* #213F2D Deep forest olive */
+    --primary-foreground: 42 33% 97%;
+
+    --secondary: 40 20% 92%;           /* #EFECE4 Unbleached linen */
+    --secondary-foreground: 40 8% 14%;
+
+    --muted: 40 18% 92%;
+    --muted-foreground: 37 7% 39%;     /* #6A655C Warm earth taupe */
+
+    --accent: 40 22% 90%;
+    --accent-foreground: 40 8% 12%;
+
+    --destructive: 9 52% 40%;          /* #9B3B31 Terracotta rust */
+    --destructive-foreground: 42 33% 98%;
+
+    --border: 38 18% 86%;              /* #E2DDD3 Crisp architectural hairline */
+    --input: 38 18% 84%;
+    --ring: 145 31% 19%;
+
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "ss01", "cv02";
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle editorial scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(38 14% 76%);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(38 12% 62%);
+}
