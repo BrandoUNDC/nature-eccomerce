@@ -31,6 +31,8 @@ jobs:
           app_location: "/frontend" # App source code path
           api_location: "" # Api source code path - optional
           output_location: "dist" # Built app content directory - optional
+        env:
+          VITE_API_BASE_URL: "https://api-nature-prod-bqh3e0c4c7c3cxb5.chilecentral-01.azurewebsites.net"
           ###### End of Repository/Build Configurations ######
 
   close_pull_request_job:
